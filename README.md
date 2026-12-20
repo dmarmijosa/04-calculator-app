@@ -1,5 +1,9 @@
 # Welcome to your Expo app 👋
 
+![Expo 53](https://img.shields.io/badge/Expo-53-000020?logo=expo&logoColor=white)
+![React Native 0.79](https://img.shields.io/badge/React%20Native-0.79-61DAFB?logo=react&logoColor=white)
+![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
